@@ -2,6 +2,8 @@
 
 Owl is a production-grade, frontend-driven web crawler built for Retrieval-Augmented Generation (RAG) pipelines. It enables interactive and incremental ingestion of web content, producing embedding-ready output for AI assistants and enterprise knowledge systems.
 
+<img width="1918" height="1022" alt="image" src="https://github.com/user-attachments/assets/9339d4ea-c531-4c08-8607-20c93561d9fc" />
+
 ---
 ## Executive Summary
 Owl offers a manageable ingestion pipeline for RAG systems. It provides frontend-driven crawling, respects robots.txt for safety and ensures deduplicated content storage. It uses MongoDB for metadata and FAISS for vector similarity search, forming a reliable backbone for AI data ingestion.
